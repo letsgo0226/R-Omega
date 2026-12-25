@@ -30,3 +30,6 @@ Bounds: 16 MiB source, 16 PDF pages, 16M image pixels, 40k extracted characters,
 
 ## Research boundaries
 ST00 verified; ST01 public research branch candidate, actual CI separately recorded by GitHub; ST02/03 shell install locally tested, iSH auth/upload/download not verified; ST04 specified local parsers; ST05 finite Traditional Chinese OCR with known reference; ST06/07 explicit eSpeak Mandarin candidate and PCM/MP3/SRT verified on original test; ST08 long books/continuation not implemented; ST09 known-reference CER only; ST10/11 unsupported specialized texts; ST12 local mode; ST13 finite G safety gate, full G–Language integration pending; ST14 real iSH/Actions end-to-end pending. No claim of universal OCR/TTS, 100% general accuracy, cross-platform compatibility or deployment.
+
+## ST02 natural voice candidate
+Independent branch r-omega-st02-natural adds opt-in offline MeloTTS built-in Mandarin female neural voice via sherpa-onnx CPU. Four candidate tests actually passed locally, including full original PNG OCR to WAV/MP3/SRT. See docs/NATURAL-MELO.md. Original ST01 eSpeak implementation and tests remain; model archive hash and component hashes are pinned, model weights are not in Git. CI outcome is recorded separately on GitHub. No validated Taiwanese accent, naturalness certification or iSH runtime compatibility.

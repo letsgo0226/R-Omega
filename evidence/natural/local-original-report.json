@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "source_sha256": "bd054a7714a9976875a6f81e768d2274907981a44d147d6bc36de5eb1b8bb57a",
+  "source_bytes": 133,
+  "core_sha256": "94163fabec72c246048dac1c330f6d8d2e95c929c4c7ed34d8875eacfc20166a",
+  "privacy": "LOCAL_ONLY_NO_UPLOAD",
+  "pages": [
+    {
+      "page": 1,
+      "method": "UTF8_BYTES",
+      "text": "閱讀使我們理解世界。\n真正的智慧始於提問。\n自由與尊嚴值得守護。\n宇宙之愛鼓勵我們關懷生命。\n",
+      "spans": [],
+      "uncertain": false
+    }
+  ],
+  "ocr_uncertain": false,
+  "ocr_accuracy": "UNKNOWN_WITHOUT_REFERENCE",
+  "g_read_gate": true,
+  "audio": {
+    "engine": "MeloTTS Chinese via sherpa-onnx 1.12.40 CPU",
+    "voice": "built-in Mandarin female sid=0",
+    "voice_note": "Neural Mandarin candidate; not a verified Taiwanese accent, pronunciation or human naturalness assessment; no voice cloning.",
+    "neural_model": {
+      "engine": "MeloTTS Chinese via sherpa-onnx 1.12.40 CPU",
+      "voice": "built-in Mandarin female sid=0",
+      "speed": 0.75,
+      "model_sha256": "bf30582eb1b012250a35b1a4a80e7dfbcf8485e7bb9de0d95efbbeef0e4ad86d",
+      "archive_sha256": "826530766943389dad1512371db97997f51676922039268178105d79b5db8217",
+      "segments": [
+        {
+          "samples": 95752,
+          "peak": 0.1789141595363617
+        },
+        {
+          "samples": 92342,
+          "peak": 0.15656164288520813
+        },
+        {
+          "samples": 84788,
+          "peak": 0.17313510179519653
+        },
+        {
+          "samples": 115310,
+          "peak": 0.31121739745140076
+        }
+      ],
+      "voice_note": "Neural Mandarin candidate; not a verified Taiwanese accent, pronunciation or human naturalness assessment; no voice cloning."
+    },
+    "sample_rate": 44100,
+    "wav_samples": 388192,
+    "wav_duration": 8.802539682539683,
+    "mp3_duration": 8.829388,
+    "segments": 4,
+    "subtitle_timing": "actual synthesized segment sample counts, not word alignment",
+    "mp3_full_decode": true
+  }
+}

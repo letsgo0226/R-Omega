@@ -1,0 +1,3 @@
+Runtime attempt 1: importing sherpa-onnx installed without dependencies failed with missing libonnxruntime.so.
+Attempt 2: installing the core distribution separately into an existing target did not merge the overlapping package directory.
+Resolved by fresh isolated target installation of pinned sherpa-onnx plus its exactly pinned core distribution. Import verified, 4 natural tests passed. No system package files or existing environment were overwritten.

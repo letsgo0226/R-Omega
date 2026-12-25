@@ -12,7 +12,7 @@ mkdir -p "$HOME/.local/lib" "$HOME/.local/bin"
 mkdir "$DEST"
 mkdir "$DEST/core" "$DEST/engine"
 cp core/G-Omega.sh "$DEST/core/"
-cp engine/read.py "$DEST/engine/"
+cp engine/read.py engine/melo.py engine/melo-model.json "$DEST/engine/"
 cp G-read "$DEST/"
 chmod 700 "$DEST/G-read"
 (umask 077; set -C; cat > "$BIN" <<'EOF'

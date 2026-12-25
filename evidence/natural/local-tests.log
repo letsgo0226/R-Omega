@@ -1,0 +1,10 @@
+test_e2e_ocr_neural (test_melo.NaturalTests.test_e2e_ocr_neural) ... ok
+test_model_hashes (test_melo.NaturalTests.test_model_hashes) ... ok
+test_unsupported_symbols (test_melo.NaturalTests.test_unsupported_symbols) ... ok
+test_untrusted_model (test_melo.NaturalTests.test_untrusted_model) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 11.814s
+
+OK
+Actual OCR to MeloTTS CPU female Mandarin, WAV/MP3/SRT and manifest verified

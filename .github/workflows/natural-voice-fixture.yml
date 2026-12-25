@@ -1,0 +1,45 @@
+name: R-Omega natural voice original fixture
+on:
+  push:
+    branches: [r-omega-st02-natural]
+permissions:
+  contents: read
+concurrency:
+  group: r-omega-natural-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    if: github.event.repository.private == false && github.ref == 'refs/heads/r-omega-st02-natural'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Explicit original model setup and tests
+        shell: bash
+        env:
+          R_OMEGA_TESSDATA: ${{ runner.temp }}/r-omega-tessdata
+          R_OMEGA_MELO_MODEL: ${{ runner.temp }}/r-omega-melo
+        run: |
+          set -euo pipefail
+          sha256sum -c SOURCE-SHA256SUMS
+          sudo apt-get update -q
+          sudo apt-get install -y --no-install-recommends python3-pil python3-venv tesseract-ocr poppler-utils espeak-ng ffmpeg curl
+          /usr/bin/python3 -m venv --system-site-packages "$RUNNER_TEMP/r-omega-venv"
+          export PATH="$RUNNER_TEMP/r-omega-venv/bin:/usr/bin:/bin:$PATH"
+          python3 -m pip install --no-cache-dir sherpa-onnx==1.12.40 numpy==2.2.6
+          sh fetch-ocr-model.sh "$R_OMEGA_TESSDATA"
+          sh fetch-melo-model.sh "$R_OMEGA_MELO_MODEL"
+          python3 -I -m unittest discover -s tests -v
+          ./G-read fixtures/original.png --all --local --lang zh-TW --tts-engine melo-onnx --melo-model "$R_OMEGA_MELO_MODEL" --tessdata "$R_OMEGA_TESSDATA" --reference fixtures/original.txt --out "$RUNNER_TEMP/r-omega-natural-output"
+          python3 engine/verify_artifact.py "$RUNNER_TEMP/r-omega-natural-output"
+          cd "$RUNNER_TEMP/r-omega-natural-output"
+          sha256sum -c SHA256SUMS
+          test "$(du -sb . | cut -f1)" -lt 2097152
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: r-omega-natural-fixture
+          path: ${{ runner.temp }}/r-omega-natural-output/
+          retention-days: 1
+          if-no-files-found: error

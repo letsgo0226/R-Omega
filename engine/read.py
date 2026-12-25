@@ -145,14 +145,19 @@ def timestamp(n,rate):
     h,ms=divmod(ms,3600000);m,ms=divmod(ms,60000);s,ms=divmod(ms,1000)
     return f"{h:02}:{m:02}:{s:02},{ms:03}"
 def speak(pages,out,work,args):
-    check(args.tts_engine=="espeak-ng","explicit --tts-engine espeak-ng required; other speech engines not yet implemented")
-    exe=os.environ.get("R_OMEGA_ESPEAK","espeak-ng")
-    voice="cmn" if args.lang=="zh-TW" else "en"
-    version=command([exe,"--version"],5).decode("utf-8","replace").strip()
-    lines=segments(pages);parts=[];cues=[];total=0;fmt=None
+    check(args.tts_engine in ("espeak-ng","melo-onnx"),"explicit --tts-engine required")
+    lines=segments(pages);parts=[];cues=[];total=0;fmt=None;neural=None
+    if args.tts_engine=="melo-onnx":
+        check(args.lang=="zh-TW" and args.melo_model,"explicit Mandarin pinned model directory required")
+        neural=json.loads(command([sys.executable,ROOT/"engine/melo.py",pathlib.Path(args.melo_model).resolve(),work],120,input=json.dumps(lines,ensure_ascii=False).encode("utf-8")))
+        version=neural["engine"];voice=neural["voice"]
+    else:
+        exe=os.environ.get("R_OMEGA_ESPEAK","espeak-ng")
+        voice="cmn" if args.lang=="zh-TW" else "en"
+        version=command([exe,"--version"],5).decode("utf-8","replace").strip()
     for i,line in enumerate(lines):
         p=work/f"speech-{i}.wav"
-        command([exe,"-v",voice,"-s","145","-w",p,"--stdin"],20,input=line.encode("utf-8"))
+        if neural is None:command([exe,"-v",voice,"-s","145","-w",p,"--stdin"],20,input=line.encode("utf-8"))
         with wave.open(str(p),"rb") as f:
             k=(f.getnchannels(),f.getsampwidth(),f.getframerate());n=f.getnframes()
             check(k[0]==1 and k[1]==2 and 8000<=k[2]<=48000 and 0<n<=k[2]*60,"speech segment WAV bound")
@@ -169,12 +174,12 @@ def speak(pages,out,work,args):
     command(["ffmpeg","-nostdin","-v","error","-i",out/"reading.mp3","-f","null","-"],60)
     probe=json.loads(command(["ffprobe","-v","error","-show_streams","-show_format","-of","json",out/"reading.mp3"],15))
     check(probe["streams"][0]["codec_name"]=="mp3" and abs(float(probe["format"]["duration"])-total/fmt[2])<0.15,"MP3 audio timing/format")
-    return {"engine":version,"voice":voice,"voice_note":"Mandarin; not a validated Taiwanese-accent or natural-voice claim" if voice=="cmn" else "English","sample_rate":fmt[2],"wav_samples":total,"wav_duration":total/fmt[2],"mp3_duration":float(probe["format"]["duration"]),"segments":len(lines),"subtitle_timing":"actual synthesized segment sample counts, not word alignment","mp3_full_decode":True}
+    return {"engine":version,"voice":voice,"voice_note":neural["voice_note"] if neural else ("Mandarin; not a validated Taiwanese-accent or natural-voice claim" if voice=="cmn" else "English"),"neural_model":neural,"sample_rate":fmt[2],"wav_samples":total,"wav_duration":total/fmt[2],"mp3_duration":float(probe["format"]["duration"]),"segments":len(lines),"subtitle_timing":"actual synthesized segment sample counts, not word alignment","mp3_full_decode":True}
 def main(argv=None):
     global DEADLINE
     DEADLINE=time.monotonic()+180
     p=argparse.ArgumentParser(description="R-Omega offline reader; no network or public upload")
-    p.add_argument("file");p.add_argument("--ocr",action="store_true");p.add_argument("--mp3",action="store_true");p.add_argument("--all",action="store_true");p.add_argument("--lang",choices=["zh-TW","en"],default="zh-TW");p.add_argument("--local",action="store_true");p.add_argument("--tessdata");p.add_argument("--tts-engine",choices=["espeak-ng"]);p.add_argument("--accept-uncertain",action="store_true");p.add_argument("--reference");p.add_argument("--out")
+    p.add_argument("file");p.add_argument("--ocr",action="store_true");p.add_argument("--mp3",action="store_true");p.add_argument("--all",action="store_true");p.add_argument("--lang",choices=["zh-TW","en"],default="zh-TW");p.add_argument("--local",action="store_true");p.add_argument("--tessdata");p.add_argument("--tts-engine",choices=["espeak-ng","melo-onnx"]);p.add_argument("--melo-model");p.add_argument("--accept-uncertain",action="store_true");p.add_argument("--reference");p.add_argument("--out")
     args=p.parse_args(argv);verify_core()
     src=pathlib.Path(args.file).expanduser().resolve()
     check(src.is_file() and 0<src.stat().st_size<=MAX_INPUT,"input file size")
