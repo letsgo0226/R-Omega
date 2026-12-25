@@ -1,0 +1,6 @@
+# Open-source speech research
+Current accepted engine: eSpeak NG 1.52.0 (GPL-3.0-or-later) Mandarin cmn, using explicitly selected candidate; local CPU, no API, no model or speech outside approved original fixtures. It is synthetic and not a demonstrated natural Taiwan accent.
+- Official project: https://github.com/espeak-ng/espeak-ng
+- Piper is an open-source local neural TTS engine, but engine license does not grant separate rights to its voice weights or training recordings. Official guidance: https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md
+- Chinese candidate huayan medium: https://huggingface.co/rhasspy/piper-voices/blob/main/zh/zh_CN/huayan/medium/MODEL_CARD . The card identifies mainland Chinese, records dataset license as unknown, and states the voice was fine-tuned from Lessac. The repository-level MIT tag is insufficient to resolve that chain. Do not download, redistribute, synthesize public test audio with, or claim it is an openly licensed Taiwan voice on that evidence. Piper engine remains a research candidate until an individually licensed suitable Mandarin voice is verified.
+- No new speech service, model or compute charge. Naturalness is for independent human listeners to assess; format/decodability alone is not speech quality.

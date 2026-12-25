@@ -1,0 +1,10 @@
+Python 3.12.16
+tesseract 5.5.0
+ leptonica-1.84.1
+pdfinfo version 26.05.0
+ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
+eSpeak NG text-to-speech: 1.52.0  Data at: /usr/lib/x86_64-linux-gnu/espeak-ng-data
+Pty Language       Age/Gender VoiceName          File                 Other Languages
+ 5  cmn             --/M      Chinese_(Mandarin,_latin_as_English) sit/cmn              (zh-cmn 5)(zh 5)
+ 5  cmn-latn-pinyin --/M      Chinese_(Mandarin,_latin_as_Pinyin) sit/cmn-Latn-pinyin  (zh-cmn 5)(zh 5)
+529c5b5797d64b126065cd55f2bb4c7fd7b15790798091b1ff259941a829330b  /tmp/r-omega-tessdata/chi_tra.traineddata

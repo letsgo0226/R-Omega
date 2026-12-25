@@ -1,0 +1,4 @@
+Original fixture artifact manifest verified
+Tampered reading artifact rejected
+final-original {'reference_characters': 43, 'edits': 0, 'cer': 0.0, 'normalization': 'whitespace only; punctuation retained'} uncertain False wav_seconds 13.542947845804989 mp3_seconds 13.609796
+final-pdf {'reference_characters': 43, 'edits': 0, 'cer': 0.0, 'normalization': 'whitespace only; punctuation retained'} uncertain True wav_seconds 13.542947845804989 mp3_seconds 13.609796

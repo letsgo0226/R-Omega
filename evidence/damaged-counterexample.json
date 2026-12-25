@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "source_sha256": "2187c24f3e3395f271698ada334523c3c8488247f7c157c50cf6b8011b662569",
+  "source_bytes": 72792,
+  "core_sha256": "94163fabec72c246048dac1c330f6d8d2e95c929c4c7ed34d8875eacfc20166a",
+  "privacy": "LOCAL_ONLY_NO_UPLOAD",
+  "pages": [
+    {
+      "page": 1,
+      "method": "OCR",
+      "text": "閱讀使我們理解\n真正的智慧始於#\n自由與尊嚴值得5\n宇宙之愛鼓勵我|\n",
+      "spans": [
+        {
+          "text": "閱讀",
+          "confidence": 93.229126,
+          "bbox": [
+            83,
+            67,
+            417,
+            55
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "使",
+          "confidence": 87.802826,
+          "bbox": [
+            220,
+            63,
+            62,
+            81
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "我",
+          "confidence": 93.138626,
+          "bbox": [
+            281,
+            63,
+            52,
+            81
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "們",
+          "confidence": 92.699234,
+          "bbox": [
+            332,
+            63,
+            46,
+            81
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "理解",
+          "confidence": 53.784706,
+          "bbox": [
+            377,
+            67,
+            123,
+            55
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "真",
+          "confidence": 93.243507,
+          "bbox": [
+            83,
+            167,
+            50,
+            54
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "正",
+          "confidence": 93.128395,
+          "bbox": [
+            160,
+            170,
+            29,
+            50
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "的",
+          "confidence": 96.995506,
+          "bbox": [
+            215,
+            167,
+            62,
+            54
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "智慧",
+          "confidence": 93.108643,
+          "bbox": [
+            307,
+            167,
+            193,
+            55
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "始",
+          "confidence": 93.162315,
+          "bbox": [
+            382,
+            163,
+            62,
+            81
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "於",
+          "confidence": 92.802673,
+          "bbox": [
+            443,
+            163,
+            31,
+            81
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "#",
+          "confidence": 54.557186,
+          "bbox": [
+            473,
+            163,
+            27,
+            81
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "自",
+          "confidence": 96.854309,
+          "bbox": [
+            87,
+            267,
+            43,
+            54
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "由",
+          "confidence": 96.547363,
+          "bbox": [
+            159,
+            267,
+            29,
+            54
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "與",
+          "confidence": 96.958549,
+          "bbox": [
+            216,
+            268,
+            30,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "尊嚴",
+          "confidence": 87.391663,
+          "bbox": [
+            251,
+            266,
+            249,
+            56
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "值得",
+          "confidence": 96.831306,
+          "bbox": [
+            390,
+            262,
+            88,
+            82
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "5",
+          "confidence": 61.491806,
+          "bbox": [
+            477,
+            262,
+            22,
+            82
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "宇宙",
+          "confidence": 95.1763,
+          "bbox": [
+            82,
+            366,
+            418,
+            56
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "之",
+          "confidence": 96.903091,
+          "bbox": [
+            211,
+            362,
+            62,
+            82
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "愛",
+          "confidence": 96.752281,
+          "bbox": [
+            272,
+            362,
+            63,
+            82
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "鼓勵",
+          "confidence": 96.366547,
+          "bbox": [
+            334,
+            366,
+            108,
+            56
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "我",
+          "confidence": 96.973869,
+          "bbox": [
+            441,
+            362,
+            42,
+            82
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "|",
+          "confidence": 59.292992,
+          "bbox": [
+            482,
+            362,
+            17,
+            82
+          ],
+          "uncertain": true
+        }
+      ],
+      "uncertain": true,
+      "model": "chi_tra",
+      "tesseract_version": "tesseract 5.5.0",
+      "pinned_model_sha256": "529c5b5797d64b126065cd55f2bb4c7fd7b15790798091b1ff259941a829330b"
+    }
+  ],
+  "ocr_uncertain": true,
+  "ocr_accuracy": "MEASURED_ON_SUPPLIED_REFERENCE_ONLY",
+  "g_read_gate": false,
+  "audio": {
+    "status": "BLOCKED_UNCERTAIN_OCR",
+    "reason": "review marked OCR spans; only explicit --accept-uncertain may proceed"
+  },
+  "evaluation": {
+    "reference_characters": 43,
+    "edits": 15,
+    "cer": 0.3488372093023256,
+    "normalization": "whitespace only; punctuation retained"
+  },
+  "reference_mismatch": true
+}

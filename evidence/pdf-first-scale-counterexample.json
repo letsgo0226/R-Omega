@@ -1,0 +1,430 @@
+{
+  "schema": 1,
+  "source_sha256": "546b603c7cfac2b381805bb33aaa5e3a451b80264f4b69a4280d759812e4c355",
+  "source_bytes": 53666,
+  "core_sha256": "94163fabec72c246048dac1c330f6d8d2e95c929c4c7ed34d8875eacfc20166a",
+  "privacy": "LOCAL_ONLY_NO_UPLOAD",
+  "pages": [
+    {
+      "page": 1,
+      "method": "OCR",
+      "text": "閱讀使我們理解世界。\n真正的償蕙始於提問。\n自由與合廠值得守護。\n手崗之愛囊勵我們關懷生命。\n",
+      "spans": [
+        {
+          "text": "閱讀",
+          "confidence": 93.268448,
+          "bbox": [
+            184,
+            147,
+            1080,
+            115
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "使",
+          "confidence": 91.855583,
+          "bbox": [
+            458,
+            140,
+            150,
+            159
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "我",
+          "confidence": 93.108398,
+          "bbox": [
+            607,
+            140,
+            110,
+            159
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "們",
+          "confidence": 93.141518,
+          "bbox": [
+            716,
+            140,
+            110,
+            159
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "理解",
+          "confidence": 96.679039,
+          "bbox": [
+            825,
+            140,
+            260,
+            159
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "世界",
+          "confidence": 92.307312,
+          "bbox": [
+            1084,
+            140,
+            209,
+            159
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "。",
+          "confidence": 93.242523,
+          "bbox": [
+            1312,
+            184,
+            37,
+            39
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "真",
+          "confidence": 93.084267,
+          "bbox": [
+            180,
+            364,
+            109,
+            114
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "正",
+          "confidence": 92.167679,
+          "bbox": [
+            356,
+            373,
+            55,
+            101
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "的",
+          "confidence": 93.29995,
+          "bbox": [
+            466,
+            364,
+            64,
+            112
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "償",
+          "confidence": 0.0,
+          "bbox": [
+            556,
+            364,
+            92,
+            114
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "蕙",
+          "confidence": 0.0,
+          "bbox": [
+            696,
+            364,
+            138,
+            114
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "始",
+          "confidence": 92.845901,
+          "bbox": [
+            846,
+            364,
+            114,
+            114
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "於",
+          "confidence": 95.437675,
+          "bbox": [
+            966,
+            364,
+            102,
+            114
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "提問",
+          "confidence": 75.422676,
+          "bbox": [
+            1076,
+            369,
+            183,
+            109
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "。",
+          "confidence": 93.010773,
+          "bbox": [
+            1312,
+            402,
+            37,
+            39
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "自",
+          "confidence": 9.756096,
+          "bbox": [
+            193,
+            582,
+            85,
+            114
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "由",
+          "confidence": 96.903595,
+          "bbox": [
+            348,
+            582,
+            56,
+            114
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "與",
+          "confidence": 93.130707,
+          "bbox": [
+            467,
+            582,
+            67,
+            113
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "合",
+          "confidence": 25.781372,
+          "bbox": [
+            586,
+            582,
+            69,
+            113
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "廠",
+          "confidence": 68.795235,
+          "bbox": [
+            705,
+            582,
+            117,
+            114
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "值得",
+          "confidence": 91.151634,
+          "bbox": [
+            854,
+            582,
+            166,
+            113
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "守護",
+          "confidence": 57.046761,
+          "bbox": [
+            1073,
+            582,
+            192,
+            113
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "。",
+          "confidence": 92.979874,
+          "bbox": [
+            1312,
+            619,
+            37,
+            39
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "手",
+          "confidence": 26.93692,
+          "bbox": [
+            182,
+            800,
+            105,
+            113
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "崗",
+          "confidence": 64.450531,
+          "bbox": [
+            339,
+            799,
+            68,
+            114
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "之",
+          "confidence": 96.799088,
+          "bbox": [
+            469,
+            799,
+            65,
+            110
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "愛",
+          "confidence": 27.054138,
+          "bbox": [
+            590,
+            799,
+            64,
+            114
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "囊",
+          "confidence": 0.0,
+          "bbox": [
+            691,
+            799,
+            87,
+            114
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "勵",
+          "confidence": 28.385254,
+          "bbox": [
+            811,
+            799,
+            86,
+            114
+          ],
+          "uncertain": true
+        },
+        {
+          "text": "我",
+          "confidence": 93.25531,
+          "bbox": [
+            962,
+            800,
+            122,
+            113
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "們",
+          "confidence": 93.212097,
+          "bbox": [
+            1104,
+            804,
+            91,
+            109
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "關懷",
+          "confidence": 93.798149,
+          "bbox": [
+            1209,
+            799,
+            176,
+            114
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "生",
+          "confidence": 93.14946,
+          "bbox": [
+            1445,
+            798,
+            132,
+            115
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "命",
+          "confidence": 92.549652,
+          "bbox": [
+            1576,
+            794,
+            112,
+            161
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "。",
+          "confidence": 93.088791,
+          "bbox": [
+            1678,
+            837,
+            37,
+            38
+          ],
+          "uncertain": false
+        }
+      ],
+      "uncertain": true,
+      "model": "chi_tra",
+      "tesseract_version": "tesseract 5.5.0",
+      "pinned_model_sha256": "529c5b5797d64b126065cd55f2bb4c7fd7b15790798091b1ff259941a829330b"
+    }
+  ],
+  "ocr_uncertain": true,
+  "ocr_accuracy": "MEASURED_ON_SUPPLIED_REFERENCE_ONLY",
+  "g_read_gate": false,
+  "audio": {
+    "status": "BLOCKED_UNCERTAIN_OCR",
+    "reason": "review marked OCR spans; only explicit --accept-uncertain may proceed"
+  },
+  "evaluation": {
+    "reference_characters": 43,
+    "edits": 7,
+    "cer": 0.16279069767441862,
+    "normalization": "whitespace only; punctuation retained"
+  },
+  "reference_mismatch": true
+}

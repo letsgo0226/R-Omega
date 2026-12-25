@@ -1,0 +1,393 @@
+{
+  "schema": 1,
+  "source_sha256": "6168079b959757cd1efebcbafb604c058cc38d546598dc96de40093fb005e997",
+  "source_bytes": 56048,
+  "core_sha256": "94163fabec72c246048dac1c330f6d8d2e95c929c4c7ed34d8875eacfc20166a",
+  "privacy": "LOCAL_ONLY_NO_UPLOAD",
+  "pages": [
+    {
+      "page": 1,
+      "method": "OCR",
+      "text": "閱讀使我們理解世界。\n真正的智慧始於提問。\n自由與尊嚴值得守護。\n宇宙之愛鼓勵我們關懷生命。\n",
+      "spans": [
+        {
+          "text": "閱讀",
+          "confidence": 91.643005,
+          "bbox": [
+            85,
+            68,
+            497,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "使",
+          "confidence": 93.049957,
+          "bbox": [
+            215,
+            62,
+            64,
+            77
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "我",
+          "confidence": 93.274368,
+          "bbox": [
+            278,
+            62,
+            54,
+            77
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "們",
+          "confidence": 93.185577,
+          "bbox": [
+            331,
+            62,
+            49,
+            77
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "理解",
+          "confidence": 96.072296,
+          "bbox": [
+            379,
+            62,
+            121,
+            77
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "世界",
+          "confidence": 92.755379,
+          "bbox": [
+            499,
+            62,
+            97,
+            77
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "。",
+          "confidence": 93.083145,
+          "bbox": [
+            604,
+            85,
+            17,
+            18
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "真",
+          "confidence": 85.48909,
+          "bbox": [
+            83,
+            168,
+            50,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "正",
+          "confidence": 92.679291,
+          "bbox": [
+            161,
+            168,
+            55,
+            51
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "的",
+          "confidence": 96.992943,
+          "bbox": [
+            217,
+            168,
+            27,
+            51
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "智慧",
+          "confidence": 84.115372,
+          "bbox": [
+            274,
+            168,
+            110,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "始",
+          "confidence": 89.433159,
+          "bbox": [
+            386,
+            168,
+            56,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "於",
+          "confidence": 96.509789,
+          "bbox": [
+            444,
+            168,
+            47,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "提問",
+          "confidence": 93.170555,
+          "bbox": [
+            498,
+            170,
+            81,
+            50
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "。",
+          "confidence": 93.269745,
+          "bbox": [
+            604,
+            185,
+            17,
+            18
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "自",
+          "confidence": 96.499413,
+          "bbox": [
+            89,
+            268,
+            39,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "由",
+          "confidence": 96.703285,
+          "bbox": [
+            158,
+            268,
+            28,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "與",
+          "confidence": 96.452591,
+          "bbox": [
+            211,
+            268,
+            34,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "尊嚴",
+          "confidence": 96.619965,
+          "bbox": [
+            251,
+            268,
+            331,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "值得",
+          "confidence": 96.713661,
+          "bbox": [
+            392,
+            264,
+            103,
+            78
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "守護",
+          "confidence": 93.244583,
+          "bbox": [
+            494,
+            264,
+            98,
+            78
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "。",
+          "confidence": 93.132858,
+          "bbox": [
+            604,
+            285,
+            17,
+            18
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "宇宙",
+          "confidence": 95.670174,
+          "bbox": [
+            84,
+            368,
+            103,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "之",
+          "confidence": 96.289345,
+          "bbox": [
+            208,
+            368,
+            38,
+            50
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "愛",
+          "confidence": 96.882057,
+          "bbox": [
+            272,
+            368,
+            29,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "鼓勵",
+          "confidence": 95.65406,
+          "bbox": [
+            331,
+            368,
+            115,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "我",
+          "confidence": 93.100517,
+          "bbox": [
+            473,
+            368,
+            27,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "們",
+          "confidence": 90.952034,
+          "bbox": [
+            508,
+            370,
+            37,
+            50
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "關懷",
+          "confidence": 96.656708,
+          "bbox": [
+            556,
+            368,
+            81,
+            52
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "生",
+          "confidence": 93.255684,
+          "bbox": [
+            662,
+            367,
+            65,
+            53
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "命",
+          "confidence": 91.952637,
+          "bbox": [
+            726,
+            363,
+            51,
+            79
+          ],
+          "uncertain": false
+        },
+        {
+          "text": "。",
+          "confidence": 93.149956,
+          "bbox": [
+            772,
+            385,
+            17,
+            18
+          ],
+          "uncertain": false
+        }
+      ],
+      "uncertain": false,
+      "model": "chi_tra",
+      "tesseract_version": "tesseract 5.5.0",
+      "pinned_model_sha256": "529c5b5797d64b126065cd55f2bb4c7fd7b15790798091b1ff259941a829330b"
+    }
+  ],
+  "ocr_uncertain": false,
+  "ocr_accuracy": "MEASURED_ON_SUPPLIED_REFERENCE_ONLY",
+  "g_read_gate": true,
+  "audio": {
+    "engine": "eSpeak NG text-to-speech: 1.52.0  Data at: /usr/lib/x86_64-linux-gnu/espeak-ng-data",
+    "voice": "cmn",
+    "voice_note": "Mandarin; not a validated Taiwanese-accent or natural-voice claim",
+    "sample_rate": 22050,
+    "wav_samples": 298622,
+    "wav_duration": 13.542947845804989,
+    "mp3_duration": 13.609796,
+    "segments": 4,
+    "subtitle_timing": "actual synthesized segment sample counts, not word alignment",
+    "mp3_full_decode": true
+  },
+  "evaluation": {
+    "reference_characters": 43,
+    "edits": 0,
+    "cer": 0.0,
+    "normalization": "whitespace only; punctuation retained"
+  }
+}

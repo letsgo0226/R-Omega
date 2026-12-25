@@ -1,0 +1,2 @@
+First OCR attempt: output TXT existed but TSV missing when custom tessdata directory lacked config files; rejected, not accepted. Corrected explicit tessedit_create_* flags.
+First 2500px PDF render gave CER 7/43 (16.28%); gate blocked TTS. Kept raw report. 1400px gave 0/43 on same fixture but some low-confidence spans; bounded dual-scale selection never uses reference for choosing candidate.

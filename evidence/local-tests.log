@@ -1,0 +1,22 @@
+test_cer_punctuation (test_read.Tests.test_cer_punctuation) ... ok
+test_damaged_blocks_audio (test_read.Tests.test_damaged_blocks_audio) ... ok
+test_docx (test_read.Tests.test_docx) ... ok
+test_docx_entity_and_duplicate (test_read.Tests.test_docx_entity_and_duplicate) ... ok
+test_e2e_speech (test_read.Tests.test_e2e_speech) ... ok
+test_exact_core_and_gate (test_read.Tests.test_exact_core_and_gate) ... ok
+test_explicit_engine_required (test_read.Tests.test_explicit_engine_required) ... ok
+test_local_install (test_read.Tests.test_local_install) ... ok
+test_markdown_exact (test_read.Tests.test_markdown_exact) ... ok
+test_no_overwrite (test_read.Tests.test_no_overwrite) ... ok
+test_ocr_png_exact (test_read.Tests.test_ocr_png_exact) ... ok
+test_pdf_ocr_with_alternates (test_read.Tests.test_pdf_ocr_with_alternates) ... ok
+test_reference_unknown (test_read.Tests.test_reference_unknown) ... ok
+test_text_layer (test_read.Tests.test_text_layer) ... ok
+test_txt_exact (test_read.Tests.test_txt_exact) ... ok
+test_unsupported_and_size (test_read.Tests.test_unsupported_and_size) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 11.362s
+
+OK
+Original Traditional Chinese PNG -> OCR -> eSpeak Mandarin -> WAV/MP3/SRT verified
